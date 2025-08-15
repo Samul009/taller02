@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "titulo": "Programación Móvil",
+    "descripcion": "La programación de aplicaciones móviles es el proceso mediante el cual se desarrollan aplicaciones de software para dispositivos móviles. En este curso, aprenderás a crear apps para Android y iOS utilizando tecnologías modernas y frameworks como React Native.",
+    "urlImagen": "https://i.pinimg.com/564x/f3/77/b0/f377b061d159a686b24a3174240a5a3a.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "2",
+    "titulo": "Desarrollo Web",
+    "descripcion": "El desarrollo web es el trabajo que se realiza para desarrollar sitios web para Internet o una intranet privada. Esto puede ir desde el desarrollo de una simple página estática hasta la creación de complejas aplicaciones web, redes sociales y plataformas de e-commerce.",
+    "urlImagen": "https://i.pinimg.com/564x/49/52/64/495264b4c718a38a9d18589f81648a04.jpg",
+    "mostrarTodo": false
+  },
+  {
+    "id": "3",
+    "titulo": "Bases de Datos",
+    "descripcion": "Una base de datos es una recopilación organizada de información o datos estructurados, que normalmente se almacena de forma electrónica en un sistema informático. Es un componente clave en el desarrollo de software y aplicaciones, ya que permite almacenar y recuperar datos de manera eficiente y segura.",
+    "urlImagen": "https://i.pinimg.com/564x/de/c4/9d/dec49d37ce13540ec6c41b8004f7a77e.jpg",
+    "mostrarTodo": true
+  }
+]
