@@ -5,36 +5,31 @@ import { useRouter } from 'expo-router';
 import usuarios from "./usuario.json";
 
 export default function InicioSesion() {
-  // Define los estados para guardar el correo y la contraseña ingresados por el usuario.
+  
   const [correo, setCorreo] = useState('');
   const [contrasena, setContrasena] = useState('');
-  // Usa el hook useRouter de Expo para manejar la navegación.
+  
   const router = useRouter();
 
-  // Esta función se encarga de la lógica de inicio de sesión.
   const handleLogin = () => {
-    // 1. Busca un usuario en el array 'usuarios' cuyo correo coincida con el correo ingresado.
-    // La comparación se hace en minúsculas para que no distinga entre mayúsculas y minúsculas.
+
     const usuarioEncontrado = usuarios.find(
       (u) => u.email.toLowerCase() === correo.toLowerCase()
     );
 
     if (usuarioEncontrado) {
-      // 2. Si se encuentra el usuario, verifica si la contraseña es correcta.
+
       if (usuarioEncontrado.password === contrasena) {
-        // 3. La contraseña es correcta: muestra un mensaje de éxito.
+
         Alert.alert(
           'Acceso Correcto',
           `¡Bienvenido, ${usuarioEncontrado.nombre}!`
         );
-        // Aquí puedes agregar la lógica para navegar a otra pantalla, como la principal.
-        // router.push('pantalla-principal');
       } else {
-        // 4. La contraseña es incorrecta: muestra un mensaje de error.
+
         Alert.alert('Error', 'Datos de acceso incorrectos.');
       }
     } else {
-      // 5. El usuario no existe en la base de datos (archivo JSON).
       Alert.alert('Error', 'El usuario no existe.');
     }
   };
